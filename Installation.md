@@ -42,7 +42,7 @@ Check for celery if is the requirement version:
 * **Step Three** - _Install `virtualenv`_:
 
 	$ sudo pip3 install virtualenv
-	$ virtualenv --python=`which python3` venv	# Where venv will be the virtualenv folder.
+	$ virtualenv --python=$(which python3) venv	# Where venv will be the virtualenv folder.
 
 * **Step Four** - _Activate the `virtualenv`. (Remember to run this inside the project)_:
 
