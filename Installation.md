@@ -4,10 +4,7 @@
 - [MongoDB](https://www.mongodb.com/download-center#community)
 
 ## Optional Requirements:
-- [RabbitMQ](https://www.rabbitmq.com/download.html)
 - Memcached([Windows](https://commaster.net/content/installing-memcached-windows)/[Ubuntu](https://memcached.org/downloads)/Mac: `$ brew install memcached`)
-
-You'll need RabbitMQ if you want to run the bot with Celery support
 
 Memcached is needed if you want real caching, remember to install a python driver (pylibmc or python-memcached) and adjust your settings accordingly. 
 
