@@ -53,3 +53,9 @@ Remember to run this inside the project:
 	$ source venv/bin/activate
 
 You should now see `(venv) user@host:~$`.
+
+
+***
+# Running marvin
+
+Now that you have completed the installation steps, you can now continue with running marvin. ([Click Here](https://github.com/BotDevGroup/marvin/wiki/Running-marvin))
