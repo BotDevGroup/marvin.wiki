@@ -9,7 +9,7 @@ Install the bot with:
     (venv)$ python3 setup.py develop
     
 Copy `default_settings.json` and rename it to `settings.json` (Open `settings.json` to customize it).
-Remember to set your Telegram bot token on `telegram_token`, as well as the urls for memcached/rabbitmq.
+Remember to set your Telegram bot token on `telegram_token`.
 This is also a good time to add any plugins.
 
     $ cp default_settings.json settings.json
@@ -17,9 +17,9 @@ This is also a good time to add any plugins.
     
 # Running the bot:
 
-## Using Celery 
+## Using Normal Run 
 
-To start the bot with celery (allows for asynchronous tasks, and scheduled tasks):
+To start the bot
 
     (venv)$ ./marvind start
     
@@ -29,12 +29,11 @@ To stop the bot:
     
 To tail the logs:
 
-    (venv)$ ./marvind celery_log
+    (venv)$ ./marvind bot_log
     
-## Running in standalone mode
+## Running in standalone mode [For Dev]
 
-This mode is for dev purposes and for people running on Windows who can't or
-aren't willing to run Celery.
+This mode is for dev purposes and for people running on Windows who don't have proper shell facilities.
 
 To start the bot:
 
@@ -49,7 +48,6 @@ Running in this mode only requires MongoDB to be running.
 
 If you want a shell and a great debugger:
     
-    $ pip install ipython ipdb
     $ ./marvind shell
 
 
