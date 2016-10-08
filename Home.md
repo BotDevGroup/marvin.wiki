@@ -23,8 +23,7 @@ Please follow our installation guide. ([Click here](https://github.com/BotDevGro
 Please follow our guide to run marvin. ([Click here](https://github.com/BotDevGroup/marvin/wiki/Running-marvin))
 
 # Plugins
-See the [sample plugin](https://github.com/BotDevGroup/marvinbot_sample_plugin)
-
+See the [sample plugin](https://github.com/BotDevGroup/marvinbot_sample_plugin).  
 More coming soon..
 
 
