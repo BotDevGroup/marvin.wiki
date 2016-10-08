@@ -23,7 +23,7 @@ This article assumes that you have user with `sudo` privileges. (DON'T USE ROOT 
 
 #####Ubuntu 
 (Tested in Ubuntu 16.04)
-
+	$ sudo apt-get update
 	$ sudo apt-get install git python3.5 python3-all-dev python3-pylibmc python3-pip python3-celery python3-dogpile.cache python3-dateutil python3-sqlalchemy python3-blinker rabbitmq-server memcached 
 	$ sudo apt-get install -y libmemcached-dev zlib1g-dev libssl-dev python-dev build-essential
 
