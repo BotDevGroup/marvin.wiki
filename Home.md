@@ -8,10 +8,7 @@ Telegram Bot written in Python
 - [MongoDB](https://www.mongodb.com/download-center#community)
 
 ## Optional Requirements:
-- [RabbitMQ](https://www.rabbitmq.com/download.html)
 - Memcached([Windows](https://commaster.net/content/installing-memcached-windows)/[Ubuntu](https://memcached.org/downloads)/Mac: `$ brew install memcached`)
-
-You'll need RabbitMQ if you want to run the bot with Celery support
 
 Memcached is need if you need real caching, remember to install a python
 driver (pylibmc or python-memcached) and adjust your settings accordingly. 
@@ -24,6 +21,7 @@ Please follow our guide to run marvin. ([Click here](https://github.com/BotDevGr
 
 # Plugins
 See the [sample plugin](https://github.com/BotDevGroup/marvinbot_sample_plugin).  
+See the [guide for plugins](https://github.com/BotDevGroup/marvin/wiki/Plugins).  
 More coming soon..
 
 
