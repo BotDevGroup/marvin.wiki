@@ -5,7 +5,7 @@
 
 ## Optional Requirements:
 - [RabbitMQ](https://www.rabbitmq.com/download.html)
-- Memcached([Windows](https://commaster.net/content/installing-memcached-windows)/[Ubuntu](https://memcached.org/downloads)/Mac: `$ brew install memcached`) 
+- Memcached([Windows](https://commaster.net/content/installing-memcached-windows)/[Ubuntu](https://memcached.org/downloads)/Mac: `$ brew install memcached`)
 
 You'll need RabbitMQ if you want to run the bot with Celery support
 
