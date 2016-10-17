@@ -1,7 +1,4 @@
 ![Python 3.5](https://img.shields.io/badge/python-3.5-blue.svg) ![License](https://img.shields.io/github/license/mashape/apistatus.svg)
-# Marvin
-Telegram Bot written in Python
-
 # Requirements
 
 - [Python 3.5](https://www.python.org/downloads/release/python-352/)
