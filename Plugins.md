@@ -1,14 +1,15 @@
 #Getting Started
-Download the source:
+####Download the desired plugin  
+Example:
 
     $ git clone git@github.com:BotDevGroup/marvinbot_sample_plugin.git
 
-Install the plugin into your virtualenv:
+####Install the plugin into your virtualenv _(virualenv is supposed to be installed in your marvin folder)_:
 
-    (venv)$ python setup.py develop
+    (venv)$ python3 setup.py develop
 
-Open your marvinbot `settings.json` and `marvinbot_sample_plugin` to your
-`plugins` list.
+Open your marvin and edit `settings.json` and add `marvinbot_sample_plugin` to your plugins list.  
+
 
 Optionally, append some configuration:
 
@@ -19,5 +20,5 @@ Optionally, append some configuration:
 Restart your marvinbot and talk to your bot :)
 
 #Creating your own Plugin
-Create your own setup.py and edit your info.
+Create your own setup.py and edit your info.  
 ![setup.py](http://i.imgur.com/574P7Ul.png)
