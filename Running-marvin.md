@@ -17,6 +17,21 @@ This is also a good time to add any plugins.
     
 # Running the bot:
 
+* **Step One** - _Install `virtualenv`_:
+
+Installation of `virtualenv`:
+
+	$ sudo pip3 install virtualenv
+	$ virtualenv --python=$(which python3) venv	# Use this command inside your project, once it's done you will see the virtualenv folder.
+
+* **Step Two** - _Activate the `virtualenv`._:
+
+Remember to run this inside the project:
+
+	$ source venv/bin/activate
+
+You should now see `(venv) user@host:~$`.
+
 ## Using Normal Run 
 
 To start the bot
@@ -55,9 +70,8 @@ If you want a shell and a great debugger:
 
 1. Go ahead and talk to [@BotFather](https://telegram.me/BotFather) to generate your bot token key.
 2. Now that you have your token already generated go to settings.json and add your token to `"telegram_token": "Your Token Goes Here"`
-3. Make sure you have rabbitmq and memcached installed in your system. 
-4. Go to the directory of the bot in your terminal and type `./marvind start`, once the bot has started, you'll see a message saying "OK". 
-5. Now open Telegram, go to your bot and say '/hello' :)
+3. Go to the directory of the bot in your terminal and type `./marvind start`, once the bot has started, you'll see a message saying "OK". 
+4. Now open Telegram, go to your bot and say '/hello' :)
 
 
 
