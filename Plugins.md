@@ -1,5 +1,5 @@
 #Getting Started
-####Download the desired plugin  
+####Download the desired plugin ([Plugin list](https://github.com/BotDevGroup/marvin/wiki/Plugin-List/))  
 Example:
 
     $ git clone git@github.com:BotDevGroup/marvinbot_sample_plugin.git
