@@ -75,6 +75,12 @@ If you want a shell and a great debugger:
 
 
 
+***
+# Installing plugins
+
+Now that you have successfully completed the running steps, you can now continue installing plugins for marvin. ([Click Here](https://github.com/BotDevGroup/marvin/wiki/Plugins))  
+
+
 Other references:
 - [Telegram API documentation](https://core.telegram.org/bots/api)
 - [python-telegram-bot documentation](https://pythonhosted.org/python-telegram-bot/)
