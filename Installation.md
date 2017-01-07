@@ -35,21 +35,6 @@ Installation of mongodb:
 
 	$ pip3 install mongoengine
 
-* **Step Three** - _Install `virtualenv`_:
-
-Installation of `virtualenv`:
-
-	$ sudo pip3 install virtualenv
-	$ virtualenv --python=$(which python3) venv	# Where venv will be the virtualenv folder.
-
-* **Step Four** - _Activate the `virtualenv`._:
-
-Remember to run this inside the project:
-
-	$ source venv/bin/activate
-
-You should now see `(venv) user@host:~$`.
-
 
 ***
 # Running marvin
