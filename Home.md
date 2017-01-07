@@ -19,7 +19,7 @@ Please follow our guide to run marvin. ([Click here](https://github.com/BotDevGr
 # Plugins
 See the [sample plugin](https://github.com/BotDevGroup/marvinbot_sample_plugin).  
 See the [guide for plugins](https://github.com/BotDevGroup/marvin/wiki/Plugins).  
-More coming soon..
+See the [plugins list](https://github.com/BotDevGroup/marvin/wiki/Plugin-List).  
 
 
 # Contributing
