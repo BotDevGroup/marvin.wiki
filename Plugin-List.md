@@ -9,3 +9,5 @@
 8. [Karma](https://github.com/BotDevGroup/marvinbot_karma_plugin)
 9. [Safelist (TG Werewolf Game)](https://github.com/BotDevGroup/marvinbot_safelist_plugin)
 10. [Ripe Atlas](https://github.com/BotDevGroup/marvinbot_ripe_atlas_plugin)
+
+See the [guide for plugins](https://github.com/BotDevGroup/marvin/wiki/Plugins).
