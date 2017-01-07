@@ -9,12 +9,12 @@
 3. [Examples](#)
 
 ## Plugins
-1. [Sample Plugin](https://github.com/BotDevGroup/marvinbot_sample_plugin)
+1. [Sample](https://github.com/BotDevGroup/marvinbot_sample_plugin)
 2. [Simple Replies](https://github.com/BotDevGroup/marvinbot_simple_replies_plugin)
-3. [Spotify Plugin](https://github.com/BotDevGroup/marvinbot_spotify_plugin)
-4. [Urban Dictionary Plugin](https://github.com/BotDevGroup/marvinbot_urban_dictionary_plugin)
-5. [Famous Quotes Plugin](https://github.com/BotDevGroup/quote_plugin)
-6. [World of Warcraft Plugin](https://github.com/BotDevGroup/world-of-warcraft-plugin)
+3. [Spotify](https://github.com/BotDevGroup/marvinbot_spotify_plugin)
+4. [Urban Dictionary](https://github.com/BotDevGroup/marvinbot_urban_dictionary_plugin)
+5. [Package Tracker](https://github.com/BotDevGroup/marvinbot_package_tracker_plugin)
+[More..](https://github.com/BotDevGroup/marvin/wiki/Plugin-List/)
 
 ## Other Resources
 1. [Frequently Asked Questions](#)
