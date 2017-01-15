@@ -15,6 +15,9 @@
 2. [BeautifulSoup](#)
 3. [mongoengine](#)
 
+# Other resources
+1. [Cookiecutter](https://cookiecutter.readthedocs.io/en/latest/readme.html)
+
 ## Plugins
 1. [Sample](https://github.com/BotDevGroup/marvinbot_sample_plugin)
 2. [Simple Replies](https://github.com/BotDevGroup/marvinbot_simple_replies_plugin)
