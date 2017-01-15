@@ -3,6 +3,7 @@
 2. [Installing marvin](https://github.com/BotDevGroup/marvin/wiki/Installation)
 3. [Running marvin](https://github.com/BotDevGroup/marvin/wiki/Running-marvin)
 4. [Plugin Guide](https://github.com/BotDevGroup/marvin/wiki/Plugins)
+5. [Creating a new plugin](https://github.com/BotDevGroup/marvin/wiki/Creating-a-new-plugin)
 
 ## Code Resources
 1. [Webhooks](https://core.telegram.org/bots/webhooks)
