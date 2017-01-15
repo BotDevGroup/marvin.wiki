@@ -24,5 +24,6 @@
 [More plugins..](https://github.com/BotDevGroup/marvin/wiki/Plugin-List/)
 
 ## Other Resources
-1. [Frequently Asked Questions](#)
-2. [Where to host Telegram Bots](#)
+1. [Bot Development Group Chat](https://t.me/botdevelopment_es)
+2. [Frequently Asked Questions](#)
+3. [Where to host Telegram Bots](#)
