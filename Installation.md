@@ -27,7 +27,7 @@ Memcached is needed if you want real caching, remember to install a python drive
 
 # Get the code
 
-* **Step Two** - _Download the source_:
+* **Step Two** - _Clone marvin's repository_:
 
 ```bash
     $ git clone git@github.com:BotDevGroup/marvin.git
