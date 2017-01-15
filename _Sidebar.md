@@ -5,8 +5,8 @@
 4. [Plugin Guide](https://github.com/BotDevGroup/marvin/wiki/Plugins)
 
 ## Code Resources
-1. [Webhooks](#)
-2. [Emoji](#)
+1. [Webhooks](https://core.telegram.org/bots/webhooks)
+2. [Emoji](http://apps.timwhitlock.info/emoji/tables/unicode)
 3. [Examples](#)
 
 # Useful libraries
