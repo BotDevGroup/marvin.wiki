@@ -59,7 +59,7 @@ You should now see a `venv` folder, you can verify this with:
     $ ls 
 ```
 
-* **Step Five** - _Activate the `virtualenv`._:
+* **Step Five** - _Activate `virtualenv`._:
 
 ```bash
     $ source venv/bin/activate
@@ -67,7 +67,7 @@ You should now see a `venv` folder, you can verify this with:
 
 You should now see `(venv) user@host:~$`. This means you are within the virtual environment.
 
-* **Step Six** - _Install the bot and its dependencies`_:
+* **Step Six** - _Install the bot and its dependencies_:
 
 Remember that you should run this command only if you are within the virtual environment.
 
