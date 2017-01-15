@@ -19,7 +19,7 @@ Memcached is needed if you want real caching, remember to install a python drive
 (Tested in Ubuntu 16.04)
 
 	# apt-get update
-	# apt-get install git python3.5 python3-all-dev python3-pylibmc python3-pip python3-dogpile.cache python3-dateutil python3-sqlalchemy python3-blinker memcached
+	# apt-get install git python3.5 python3-all-dev python3-pylibmc python3-pip python3-dogpile.cache python3-dateutil python3-blinker memcached
 	# apt-get install -y libmemcached-dev zlib1g-dev libssl-dev python-dev build-essential
 
 #####Arch Linux
