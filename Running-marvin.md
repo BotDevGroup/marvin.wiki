@@ -1,13 +1,5 @@
 # Getting started
-
-Download the source with:
-
-	$ git clone git@github.com:BotDevGroup/marvin.git
-
-Install the bot with:
-
-    (venv)$ python3 setup.py develop
-    
+   
 Copy `default_settings.json` and rename it to `settings.json` (Open `settings.json` to customize it).
 Remember to set your Telegram bot token on `telegram_token`.
 This is also a good time to add any plugins.
