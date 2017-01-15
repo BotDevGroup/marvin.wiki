@@ -1,30 +1,25 @@
 # Getting started
-   
-Copy `default_settings.json` and rename it to `settings.json` (Open `settings.json` to customize it).
-Remember to set your Telegram bot token on `telegram_token`.
-This is also a good time to add any plugins.
+***
+* **Step One** - _Activate the `virtualenv`_:
+If you are not already within the virtual environment, run:
 
-    $ cp default_settings.json settings.json
-    
-    
-# Running the bot:
+```bash
+    $ source venv/bin/activate
+```
+You should now see (venv) user@host:~$. This means you are within the virtual environment.
+For reference, all commands that start with (venv) require you to be within the virtual environment.
 
-* **Step One** - _Install `virtualenv`_:
+* **Step Two** - _Run marvin_:
 
-Installation of `virtualenv`:
+## Standalone (Recommended for development)
 
-	$ sudo pip3 install virtualenv
-	$ virtualenv --python=$(which python3) venv	# Use this command inside your project, once it's done you will see the virtualenv folder.
+```bash
+    (venv)$ ./run_standalone.py
+```
+Stop the bot with `Ctrl+C` then answer `y` and hit `Enter` when prompted to quit.
+Running in this mode only requires MongoDB to be running.
 
-* **Step Two** - _Activate the `virtualenv`._:
-
-Remember to run this inside the project:
-
-	$ source venv/bin/activate
-
-You should now see `(venv) user@host:~$`.
-
-## Using Normal Run 
+## Daemon
 
 To start the bot
 
@@ -37,34 +32,12 @@ To stop the bot:
 To tail the logs:
 
     (venv)$ ./marvind bot_log
-    
-## Running in standalone mode [For Dev]
-
-This mode is for dev purposes and for people running on Windows who don't have proper shell facilities.
-
-To start the bot:
-
-    (venv)$ python run_standalone.py
-    
-This will bring the bot up in the current shell, to exit just hit `Ctrl+C` and
-confirm.
-
-Running in this mode only requires MongoDB to be running.
-    
+   
 ## Shell
 
 If you want a shell and a great debugger:
     
     $ ./marvind shell
-
-
-####How to setup your Bot
-
-1. Go ahead and talk to [@BotFather](https://telegram.me/BotFather) to generate your bot token key.
-2. Now that you have your token already generated go to settings.json and add your token to `"telegram_token": "Your Token Goes Here"`
-3. Go to the directory of the bot in your terminal and type `./marvind start`, once the bot has started, you'll see a message saying "OK". 
-4. Now open Telegram, go to your bot and say '/hello' :)
-
 
 
 ***
