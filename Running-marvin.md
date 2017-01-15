@@ -1,5 +1,5 @@
-# Getting started
-***
+# First things first
+
 * **Step One** - _Activate the `virtualenv`_:
 If you are not already within the virtual environment, run:
 
