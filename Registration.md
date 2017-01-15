@@ -1,4 +1,4 @@
-#### Register your bot
+# Register your bot
 
 0. If you already have a token for your bot, [skip these steps](https://github.com/BotDevGroup/marvin/wiki/Installation).
 1. Go ahead and talk to [@BotFather](https://telegram.me/BotFather). Click *Start* to start talking with [@BotFather](https://telegram.me/BotFather).
