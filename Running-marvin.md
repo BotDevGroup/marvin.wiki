@@ -1,5 +1,5 @@
 # Getting started
-***
+
 Download the source with:
 
 	$ git clone git@github.com:BotDevGroup/marvin.git
