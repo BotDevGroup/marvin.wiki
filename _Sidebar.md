@@ -1,12 +1,18 @@
 ## Getting Ready
-1. [Installing marvin](https://github.com/BotDevGroup/marvin/wiki/Installation)
-2. [Running marvin](https://github.com/BotDevGroup/marvin/wiki/Running-marvin)
-3. [Plugin Guide](https://github.com/BotDevGroup/marvin/wiki/Plugins)
+1. [Register your bot](https://github.com/BotDevGroup/marvin/wiki/Registration)
+2. [Installing marvin](https://github.com/BotDevGroup/marvin/wiki/Installation)
+3. [Running marvin](https://github.com/BotDevGroup/marvin/wiki/Running-marvin)
+4. [Plugin Guide](https://github.com/BotDevGroup/marvin/wiki/Plugins)
 
 ## Code Resources
 1. [Webhooks](#)
 2. [Emoji](#)
 3. [Examples](#)
+
+# Useful libraries
+1. [requests](#)
+2. [BeautifulSoup](#)
+3. [mongoengine](#)
 
 ## Plugins
 1. [Sample](https://github.com/BotDevGroup/marvinbot_sample_plugin)
