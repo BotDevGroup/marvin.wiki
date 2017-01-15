@@ -30,6 +30,8 @@ Optionally, append some configuration to `settings.json` (some plugins require s
 ```
 Restart your marvinbot and talk to your bot :)
 
+***
 #Creating your own Plugin
-Create your own setup.py and edit your info.  
-![setup.py](http://i.imgur.com/574P7Ul.png)
+Now that you have successfully managed to run your bot, you may want to create a new plugin to add functionality.
+
+[Click here](https://github.com/BotDevGroup/marvin/wiki/Creating-a-new-plugin)
