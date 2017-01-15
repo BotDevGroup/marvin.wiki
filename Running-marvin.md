@@ -1,15 +1,13 @@
-# First things first
+# Activate the virtual environment
 
-* **Step One** - _Activate the `virtualenv`_:
 If you are not already within the virtual environment, run:
 
 ```bash
+    $ cd ./marvin
     $ source venv/bin/activate
 ```
 You should now see (venv) user@host:~$. This means you are within the virtual environment.
 For reference, all commands that start with (venv) require you to be within the virtual environment.
-
-* **Step Two** - _Run marvin_:
 
 ## Standalone (Recommended for development)
 
@@ -37,7 +35,7 @@ To tail the logs:
 
 If you want a shell and a great debugger:
     
-    $ ./marvind shell
+    (venv)$ ./marvind shell
 
 
 ***
