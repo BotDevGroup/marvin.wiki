@@ -1,5 +1,7 @@
 # Activate the virtual environment
 
+If you have not created a virtual environment yet, [click here](https://github.com/BotDevGroup/marvin/wiki/Installation#set-up-your-python-environment).
+
 If you are not already within the virtual environment, run:
 
 ```bash
