@@ -26,6 +26,8 @@ Memcached is needed if you want real caching, remember to install a python drive
 	# pacman -S memcached mongodb libmemcached boost
 
 ### Windows
+(Tested on Windows 10)
+
 * Download and install Python 3 from [here](https://www.python.org/downloads/). Make sure Python is added to the PATH variable.
 * Download and install MongoDB from [here](https://www.mongodb.com/download-center#community). Make sure you start the service if it is not started automatically.
 
@@ -39,7 +41,6 @@ Memcached is needed if you want real caching, remember to install a python drive
 ```
 
 ### Windows
-(Tested on Windows 10)
 * Install a Git client if you don't already have one. Examples: [GitKraken](https://www.gitkraken.com/), [Git](https://git-scm.com/), [SourceTree](https://www.sourcetreeapp.com/), [git-control](https://atom.io/packages/git-control)
 * Clone the following repository: git@github.com:BotDevGroup/marvin.git
 * Open a new command prompt or PowerShell prompt.
