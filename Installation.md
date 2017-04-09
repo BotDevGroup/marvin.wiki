@@ -18,9 +18,9 @@ Memcached is needed if you want real caching, remember to install a python drive
 ##### Ubuntu 
 (Tested on Ubuntu 16.10)
 
-	# apt-get update
-	# apt-get install git python3.5 python3-all-dev python3-pylibmc python3-pip python3-dogpile.cache python3-dateutil python3-blinker memcached
-	# apt-get install -y libmemcached-dev zlib1g-dev libssl-dev python-dev build-essential
+	$ sudo apt-get update
+	$ apt-get install git python3.5 python3-all-dev python3-pylibmc python3-pip python3-dogpile.cache python3-dateutil python3-blinker memcached
+	$ apt-get install -y libmemcached-dev zlib1g-dev libssl-dev python-dev build-essential
 
 ##### Arch Linux
 	# pacman -S memcached mongodb libmemcached boost
