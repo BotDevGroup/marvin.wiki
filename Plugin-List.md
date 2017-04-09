@@ -1,4 +1,4 @@
-#List of Plugins
+# List of Plugins
 1. [Sample](https://github.com/BotDevGroup/marvinbot_sample_plugin)
 2. [Simple Replies](https://github.com/BotDevGroup/marvinbot_simple_replies_plugin)
 3. [Spotify](https://github.com/BotDevGroup/marvinbot_spotify_plugin)
@@ -9,6 +9,7 @@
 8. [Karma](https://github.com/BotDevGroup/marvinbot_karma_plugin)
 9. [Safelist (TG Werewolf Game)](https://github.com/BotDevGroup/marvinbot_safelist_plugin)
 10. [Ripe Atlas](https://github.com/BotDevGroup/marvinbot_ripe_atlas_plugin)
-11. [Substitutions](https://github.com/BotDevGroup/substitutions_plugin)
+11. [WolframAlpha](https://github.com/BotDevGroup/wolframalpha_plugin)
+12. [Substitutions](https://github.com/BotDevGroup/substitutions_plugin)
 
 See the [guide for plugins](https://github.com/BotDevGroup/marvin/wiki/Plugins).
