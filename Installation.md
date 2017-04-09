@@ -17,14 +17,15 @@ Memcached is needed if you want real caching, remember to install a python drive
 
 ##### Ubuntu 
 (Tested on Ubuntu 16.10)
-
-	$ sudo apt-get update
-	$ apt-get install git python3.5 python3-all-dev python3-pylibmc python3-pip python3-dogpile.cache python3-dateutil python3-blinker memcached
-	$ apt-get install -y libmemcached-dev zlib1g-dev libssl-dev python-dev build-essential
-
+```bash
+    $ sudo apt-get update
+    $ apt-get install git python3.5 python3-all-dev python3-pylibmc python3-pip python3-dogpile.cache python3-dateutil python3-blinker memcached
+    $ apt-get install -y libmemcached-dev zlib1g-dev libssl-dev python-dev build-essential
+```
 ##### Arch Linux
-	# pacman -S memcached mongodb libmemcached boost
-
+```
+    # pacman -S memcached mongodb libmemcached boost
+```
 ### Windows
 (Tested on Windows 10)
 
@@ -58,7 +59,7 @@ Copy `default_settings.json` and rename it to `settings.json` then open it with 
 
 ### Linux and Mac
 ```bash
-    # pip3 install virtualenv
+    $ pip3 install virtualenv
     $ virtualenv --python=$(which python3) venv
 ```
 
