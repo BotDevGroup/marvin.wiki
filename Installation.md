@@ -16,7 +16,7 @@ Memcached is needed if you want real caching, remember to install a python drive
 * **Step One** _- Install `python3.5`, `memcached`, `pip3` and others._:
 
 ##### Ubuntu 
-(Tested in Ubuntu 16.04)
+(Tested on Ubuntu 16.10)
 
 	# apt-get update
 	# apt-get install git python3.5 python3-all-dev python3-pylibmc python3-pip python3-dogpile.cache python3-dateutil python3-blinker memcached
@@ -39,6 +39,7 @@ Memcached is needed if you want real caching, remember to install a python drive
 ```
 
 ### Windows
+(Tested on Windows 10)
 * Install a Git client if you don't already have one. Examples: [GitKraken](https://www.gitkraken.com/), [Git](https://git-scm.com/), [SourceTree](https://www.sourcetreeapp.com/), [git-control](https://atom.io/packages/git-control)
 * Clone the following repository: git@github.com:BotDevGroup/marvin.git
 * Open a new command prompt or PowerShell prompt.
