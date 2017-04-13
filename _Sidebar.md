@@ -24,9 +24,10 @@
 3. [Spotify](https://github.com/BotDevGroup/marvinbot_spotify_plugin)
 4. [Urban Dictionary](https://github.com/BotDevGroup/marvinbot_urban_dictionary_plugin)
 5. [Package Tracker](https://github.com/BotDevGroup/marvinbot_package_tracker_plugin)  
-[More plugins..](https://github.com/BotDevGroup/marvin/wiki/Plugin-List/)
+[More plugins..](https://github.com/BotDevGroup/marvin/wiki/Plugin-List)
 
 ## Other Resources
-1. [Bot Development Group Chat](https://t.me/botdevelopment_es)
-2. [Frequently Asked Questions](#)
-3. [Where to host Telegram Bots](#)
+1. [Project Team](https://github.com/BotDevGroup/marvin/wiki/Project-Team)
+2. [Bot Development Group Chat](https://t.me/botdevelopment_es)
+3. [Frequently Asked Questions](#)
+4. [Where to host Telegram Bots](#)
