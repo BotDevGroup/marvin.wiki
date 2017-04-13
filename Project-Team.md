@@ -6,7 +6,7 @@
 * [warchiefx](https://github.com/warchiefx)
 
 ### Core Developers
-* [Albert64](https://github.com/Albert62)
+* [Albert62](https://github.com/Albert62)
 * [Cameri](https://github.com/Cameri)
 
 ### Plugin Developers
