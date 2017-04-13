@@ -10,10 +10,10 @@
 Memcached is need if you need real caching, remember to install a python
 driver (pylibmc or python-memcached) and adjust your settings accordingly. 
 
-#Installation Guide
+# Installation Guide
 Please follow our installation guide. ([Click here](https://github.com/BotDevGroup/marvin/wiki/Installation))
 
-#Running Marvin
+# Running Marvin
 Please follow our guide to run marvin. ([Click here](https://github.com/BotDevGroup/marvin/wiki/Running-marvin))
 
 # Plugins
