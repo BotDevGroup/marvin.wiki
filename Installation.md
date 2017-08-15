@@ -59,7 +59,7 @@ Copy `default_settings.json` and rename it to `settings.json` then open it with 
 
 ### Linux and Mac
 ```bash
-    $ pip3 install virtualenv
+    $ pip3 install virtualenv #sudo -H pip3 install virtualenv (if it doesn't work)
     $ virtualenv --python=$(which python3) venv
 ```
 
