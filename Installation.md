@@ -16,7 +16,7 @@ Memcached is needed if you want real caching, remember to install a python drive
 * **Step One** _- Install `python3.5`, `memcached`, `pip3` and others._:
 
 ##### Ubuntu 
-(Tested on Ubuntu 16.10)
+(Tested on Ubuntu 16.10+)
 ```bash
     $ sudo apt-get update
     $ sudo apt-get install git python3.5 python3-all-dev python3-pylibmc python3-pip python3-dogpile.cache python3-dateutil python3-blinker memcached
