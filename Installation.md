@@ -25,6 +25,8 @@ Memcached is needed if you want real caching, remember to install a python drive
 ##### Arch Linux
 ```
     # pacman -S memcached mongodb libmemcached boost
+    # systemctl enable mongodb
+    # systemctl start mongodb
 ```
 ### Windows
 (Tested on Windows 10)
