@@ -13,7 +13,7 @@ Memcached is needed if you want real caching, remember to install a python drive
 
 ### Linux 
 
-* **Step One** _- Install `python3.5`, `memcached`, `pip3` and others._:
+* **Step One** _- Install `python3.5`, `memcached`, `pip3`, `ipython` and others._:
 
 ##### Ubuntu 
 (Tested on Ubuntu 16.10+)
