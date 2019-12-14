@@ -34,6 +34,16 @@ Memcached is needed if you want real caching, remember to install a python drive
 * Download and install Python 3 from [here](https://www.python.org/downloads/). Make sure Python is added to the PATH variable.
 * Download and install MongoDB from [here](https://www.mongodb.com/download-center#community). Make sure you start the service if it is not started automatically.
 
+### Mac OS Catalina
+
+```bash
+    $ pip3 install ipython
+    $ brew tap mongodb/brew
+    $ brew install mongodb-community@3.6
+    $ echo 'export PATH="/usr/local/opt/mongodb-community@3.6/bin:$PATH"' >> ~/.zshrc
+    $ brew services start mongodb/brew/mongodb-community@3.6
+```
+
 # Get the code
 
 * **Step Two** - _Clone marvin's repository_:
