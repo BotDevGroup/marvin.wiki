@@ -1,6 +1,6 @@
 # Requirements
 
-- [Python 3.5](https://www.python.org/downloads/release/python-352/)
+- [Python 3.5.6](https://www.python.org/downloads/release/python-356/)
 - [MongoDB](https://www.mongodb.com/download-center#community)
 
 ## Optional Requirements
