@@ -1,7 +1,7 @@
 # Requirements
 
 - [Python 3.5.6](https://www.python.org/downloads/release/python-356/)
-- [MongoDB](https://www.mongodb.com/download-center#community)
+- [MongoDB](https://www.mongodb.com/download-center/community)
 
 ## Optional Requirements
 - Memcached ([Windows](https://commaster.net/content/installing-memcached-windows)/[Ubuntu](https://memcached.org/downloads)/Mac: `$ brew install memcached`)
@@ -32,7 +32,7 @@ Memcached is needed if you want real caching, remember to install a python drive
 (Tested on Windows 10)
 
 * Download and install Python 3 from [here](https://www.python.org/downloads/). Make sure Python is added to the PATH variable.
-* Download and install MongoDB from [here](https://www.mongodb.com/download-center#community). Make sure you start the service if it is not started automatically.
+* Download and install MongoDB from [here](https://www.mongodb.com/download-center/community). Make sure you start the service if it is not started automatically.
 
 ### Mac OS Catalina
 
